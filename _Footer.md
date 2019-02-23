@@ -1,1 +1,0 @@
-Credits where they are due, thanks for stopping by.
